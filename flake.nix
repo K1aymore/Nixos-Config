@@ -31,6 +31,10 @@
     #   flake = false;
     #   url = "gitlab:videolan/libplacebo?host=code.videolan.org";
     # };
+    yt-dlp-git = {
+      flake = false;
+      url = "github:yt-dlp/yt-dlp";
+    };
     firefox-nightly = {
       url = "github:nix-community/flake-firefox-nightly";
       inputs.nixpkgs.follows = "nixpkgs";

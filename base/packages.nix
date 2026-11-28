@@ -1,4 +1,4 @@
-{ config, lib, pkgs, ... }:
+{ config, lib, pkgs, inputs, ... }:
 
 {
   config = {
@@ -226,6 +226,15 @@
       glibc_multi
 
       distrobox
+    ];
+
+
+    nixpkgs.overlays = [
+      (final: prev: {
+        yt-dlp = prev.yt-dlp.overrideAttrs (old: {
+          src = inputs.yt-dlp-git;
+        });
+      })
     ];
 
     # https://github.com/Mic92/nix-ld

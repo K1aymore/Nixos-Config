@@ -345,7 +345,8 @@
         "jovian-nixos": "jovian-nixos",
         "nix-minecraft": "nix-minecraft",
         "nixpkgs": "nixpkgs_5",
-        "nixpkgs-superstable": "nixpkgs-superstable"
+        "nixpkgs-superstable": "nixpkgs-superstable",
+        "yt-dlp-git": "yt-dlp-git"
       }
     },
     "systems": {
@@ -375,6 +376,22 @@
       "original": {
         "owner": "nix-systems",
         "repo": "default",
+        "type": "github"
+      }
+    },
+    "yt-dlp-git": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795543628,
+        "narHash": "sha256-nQdQm48lsICquIz+L1wkmWFn8fPLhW08coJIozQvgxM=",
+        "owner": "yt-dlp",
+        "repo": "yt-dlp",
+        "rev": "da452a569fb3d04091468d920f9b9e68512e0373",
+        "type": "github"
+      },
+      "original": {
+        "owner": "yt-dlp",
+        "repo": "yt-dlp",
         "type": "github"
       }
     }
