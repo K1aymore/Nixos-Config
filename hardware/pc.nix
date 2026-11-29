@@ -19,13 +19,13 @@
 
   boot.loader = {
     # Use the systemd-boot EFI boot loader.
-    #     systemd-boot.enable = true;
-    efi.canTouchEfiVariables = true;
+    # systemd-boot.enable = true;
+    # efi.canTouchEfiVariables = true;
 
     grub = {
       enable = true;
       efiSupport = true;
-      #efiInstallAsRemovable = true;
+      efiInstallAsRemovable = true;
       device = "nodev";
     };
   };
